@@ -3,7 +3,7 @@ title: Políticas de egress
 weight: 10
 ---
 
-Este guia explica como o Vectora controla o tráfego de saída do agente: a política de egress, que
+Este guia explica como a Vectora controla o tráfego de saída do agente: a política de egress, que
 vale para as ferramentas de rede, e o isolamento de rede do sandbox, que vale para os comandos
 executados no worker.
 
@@ -12,7 +12,7 @@ executados no worker.
 
 ## Pré-requisitos
 
-- Um workspace aberto no Vectora.
+- Um workspace aberto na Vectora.
 - Para o isolamento de rede de comandos: o sandbox ativo no workspace (veja
   [Sandbox](../../concepts/sandbox)).
 
@@ -97,7 +97,7 @@ Antes de usar essas capacidades, confira os limites de plataforma, configuraçã
 - No macOS o sandbox não liga sozinho, e o worker persistente não usa o Seatbelt (`sandbox-exec`).
 - Em kernels sem Landlock ABI V4, `allow_tcp_ports` não é aplicado; o worker registra que a
   restrição não está em vigor.
-- O Vectora mapeia quais backends de sandbox conseguem aplicar restrições de rede, mas ainda não
+- A Vectora mapeia quais backends de sandbox conseguem aplicar restrições de rede, mas ainda não
   recusa a execução quando o backend escolhido não consegue.
 - A cobertura da política de egress é a das ferramentas listadas acima; não presuma que outros
   caminhos de rede usam os mesmos controles.

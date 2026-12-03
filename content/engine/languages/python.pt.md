@@ -5,7 +5,7 @@ weight: 2
 ---
 
 O pacote Python `vectora-engine` é uma fachada PyO3 para o Rust. Ele é destinado a hosts Python,
-como o backend do Vectora. Ainda não está publicado no PyPI; compile a partir do checkout.
+como o backend da Vectora. Ainda não está publicado no PyPI; compile a partir do checkout.
 
 ```bash
 scons install

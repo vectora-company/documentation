@@ -3,7 +3,7 @@ title: Webhooks de Observabilidade
 weight: 7
 ---
 
-A infraestrutura de webhook do Vectora (`backend/api/handlers/webhooks.py`) já vem com suporte
+A infraestrutura de webhook da Vectora (`backend/api/handlers/webhooks.py`) já vem com suporte
 nativo a alguns providers (GitHub, GitLab, Slack, Linear, email). Pra ferramentas de alerta e
 observabilidade — Sentry, Grafana, PagerDuty e o resto desse universo — não existe um parser
 específico de vendor. Em vez disso, existe um endpoint genérico com um contrato de payload fixo e
@@ -85,7 +85,7 @@ disponível, ou um relay leve caso contrário.
 4. Configure o header `X-Webhook-Secret` com o valor do seu `OBSERVABILITY_WEBHOOK_SECRET` (headers
    customizados estão disponíveis em Internal Integrations; webhooks simples de Alert Rule podem
    precisar de um pequeno relay se o seu plano do Sentry não suportar headers customizados).
-5. Mapeie os campos do payload do Sentry pros do Vectora: `event.title` → `title`,
+5. Mapeie os campos do payload do Sentry pros da Vectora: `event.title` → `title`,
    `event.culprit`/`event.message` → `description`, `event.level` (`fatal`/`error` →
    `critical`/`high`, `warning` → `medium`, `info`/`debug` → `low`) → `severity`, `url` → `url`,
    `event.event_id` ou o id da issue → `external_id`.
@@ -98,7 +98,7 @@ disponível, ou um relay leve caso contrário.
 4. Em **Optional Webhook settings**, adicione um header HTTP customizado `X-Webhook-Secret` com seu
    secret.
 5. O payload padrão do Grafana é seu próprio formato JSON (`alerts[]`, `commonLabels`, etc.), não o
-   contrato do Vectora — use um **Custom Payload / message template** se sua versão do Grafana
+   contrato da Vectora — use um **Custom Payload / message template** se sua versão do Grafana
    suportar, pra emitir `{title, description, severity, url, external_id}` diretamente, mapeando
    `alertname`/`summary` → `title`, `description`/`annotations` → `description`, o label `severity`
    do alerta → `severity`, `generatorURL` → `url`, e `fingerprint` → `external_id` (o fingerprint do

@@ -3,13 +3,14 @@ title: Introdução
 weight: 1
 ---
 
-## O que é o Vectora
+## O que é a Vectora
 
-Vectora é um **workspace de IA self-hosted** para equipes de desenvolvimento. Ele roda inteiramente
-no seu servidor — sua VPS, sua máquina local, o servidor da sua empresa — e resolve dois problemas
-que a maioria dos assistentes de IA ignora: te dar, a você e ao agente, as **mesmas superfícies de
-trabalho** (filesystem, terminal, git, navegador — não um chat narrando ações que você nunca vê), e
-**fazer o agente conhecer de verdade o seu projeto**, não só gerar código genérico.
+A Vectora é um **workspace de IA self-hosted** para equipes de desenvolvimento. Ela roda
+inteiramente no seu servidor — sua VPS, sua máquina local, o servidor da sua empresa — e resolve
+dois problemas que a maioria dos assistentes de IA ignora: te dar, a você e ao agente, as **mesmas
+superfícies de trabalho** (filesystem, terminal, git, navegador — não um chat narrando ações que
+você nunca vê), e **fazer o agente conhecer de verdade o seu projeto**, não só gerar código
+genérico.
 
 Isso acontece por dois caminhos que trabalham juntos:
 
@@ -54,13 +55,13 @@ O mesmo backend atende três superfícies diferentes, ao mesmo tempo:
    [Usando a workbench](../guides/using-the-workbench).
 2. **CLI** — `vectora start`, `vectora config`, `vectora storage` — veja a
    [referência de CLI](../reference/cli).
-3. **MCP client** — o Vectora se conecta a servidores MCP que você instalar (um marketplace de
-   conectores, mais registro manual) pra que o agente use as tools deles. O Vectora não se expõe
+3. **MCP client** — a Vectora se conecta a servidores MCP que você instalar (um marketplace de
+   conectores, mais registro manual) pra que o agente use as tools deles. A Vectora não se expõe
    como servidor MCP pra outros harnesses — veja [Cliente MCP](../reference/mcp-client).
 
 ## Código aberto e operação
 
-O Vectora é distribuído sob a licença
+A Vectora é distribuída sob a licença
 [AGPL-3.0](https://github.com/vectora-company/vectora/blob/master/LICENSE). Você pode executar a
 aplicação na sua máquina ou infraestrutura e estudar, modificar e redistribuir o código conforme os
 termos da licença. A licença não significa que todos os recursos tenham sido validados para produção
@@ -68,8 +69,8 @@ ou que serviços externos sejam gratuitos.
 
 O modo de armazenamento local usa SQLite e LanceDB. Providers de IA e integrações externas são
 configurados pelo operador; custos, retenção e uso dos dados enviados seguem as políticas de cada
-serviço conectado. Recursos que dependem do Vectora Services podem exigir conta ou uma assinatura
-ativa. Consulte o [repositório](https://github.com/vectora-company/vectora), o
+serviço conectado. Recursos que dependem do serviço Vectora Services podem exigir conta ou uma
+assinatura ativa. Consulte o [repositório](https://github.com/vectora-company/vectora), o
 [guia de contribuição](https://github.com/vectora-company/vectora/blob/master/CONTRIBUTING.md) e a
 [página de releases](https://github.com/vectora-company/vectora/releases) para informações
 verificáveis.

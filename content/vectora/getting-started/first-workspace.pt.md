@@ -3,7 +3,7 @@ title: Primeiro Workspace
 weight: 5
 ---
 
-Um **workspace** é uma pasta do seu sistema de arquivos registrada no Vectora. É a unidade em torno
+Um **workspace** é uma pasta do seu sistema de arquivos registrada na Vectora. É a unidade em torno
 da qual o agente organiza contexto: RAG, Context Graph, git, terminal e o editor de arquivos operam
 dentro do workspace ativo.
 
@@ -35,7 +35,7 @@ proteger diretórios sensíveis num servidor compartilhado.
 
 ## Git
 
-Se a pasta já é um repositório git, o Vectora detecta automaticamente e habilita a aba **Diff
+Se a pasta já é um repositório git, a Vectora detecta automaticamente e habilita a aba **Diff
 (Git)** na workbench. Se não for, você pode pedir ao agente pra rodar `git init`, ou fazer isso você
 mesmo antes de confiar na pasta.
 

@@ -3,7 +3,7 @@ title: Automação do Agente
 weight: 6
 ---
 
-Além de responder no turno atual, o agente do Vectora consegue delegar trabalho a subagentes
+Além de responder no turno atual, o agente da Vectora consegue delegar trabalho a subagentes
 isolados, agendar trabalho pra depois, aprender padrões reutilizáveis de uma sessão, reagir a
 webhooks externos e receber mensagens de fora da UI do chat.
 
@@ -34,7 +34,7 @@ no turno atual.
 
 ## Remember — aprendizado automático, sempre com aprovação
 
-A cada 5 turnos de uma conversa, o Vectora automaticamente revisa a transcrição em busca de padrões
+A cada 5 turnos de uma conversa, a Vectora automaticamente revisa a transcrição em busca de padrões
 reutilizáveis — skills que valem a pena salvar, fatos que valem a pena lembrar — e, se encontrar
 algo, propõe na próxima vez que você interagir com aquela thread. Nada é escrito automaticamente: a
 proposta fica pendente até você aprovar ou rejeitar, e uma proposta pendente bloqueia um novo
@@ -42,7 +42,7 @@ disparo automático até ser resolvida (então não empilha propostas repetidas)
 
 Você também pode disparar isso manualmente, ou fazer o agente salvar um fato específico ou instalar
 uma skill específica diretamente — as duas ações exigem sua aprovação do mesmo jeito, e as duas
-deixam um artefato visível na **aba Plan** depois de aprovadas, então o que o Vectora aprendeu sobre
+deixam um artefato visível na **aba Plan** depois de aprovadas, então o que a Vectora aprendeu sobre
 seu projeto continua visível e consultável, não só um diff que rola pra fora da tela.
 
 ## Automação disparada por webhook
@@ -51,12 +51,12 @@ Além de agendamentos, uma tarefa em segundo plano também pode ser disparada po
 entrada — um PR do GitHub abrindo, uma issue do GitHub mudando de estado, ou um alerta da sua stack
 de observabilidade. O payload do evento é embutido na instrução do agente, então ele lê o mesmo
 contexto que um humano colaria. Veja [Modelos de Webhook](../webhook-templates) pros modelos
-concretos que o Vectora entrega (revisão de PR, sync de issue, alertas de observabilidade) e
+concretos que a Vectora entrega (revisão de PR, sync de issue, alertas de observabilidade) e
 [Webhooks de Observabilidade](../observability-webhooks) pro contrato genérico de alerta.
 
 ## Vectora Connect — recebendo mensagens de fora da UI do chat
 
-O Vectora Connect entrega chat através de plataformas além da UI embutida — Telegram (long polling),
+A Vectora Connect entrega chat através de plataformas além da UI embutida — Telegram (long polling),
 Discord (WebSocket Gateway), Slack (Socket Mode) e email (IMAP/SMTP) estão implementados e rodando
 hoje, cada um traduzindo o formato nativo de mensagem daquela plataforma pro mesmo turno que a UI de
 chat embutida produz, depois respondendo de volta por aquela plataforma. Connect é uma feature

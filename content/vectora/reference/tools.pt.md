@@ -3,7 +3,7 @@ title: Referência de Tools
 weight: 3
 ---
 
-O Vectora oferece ferramentas nativas organizadas por categoria, além de conexão a servidores MCP
+A Vectora oferece ferramentas nativas organizadas por categoria, além de conexão a servidores MCP
 configurados pelo usuário. A lista e a disponibilidade de ferramentas podem variar conforme versão,
 permissões e integrações habilitadas.
 

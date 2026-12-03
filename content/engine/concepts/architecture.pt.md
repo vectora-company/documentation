@@ -8,7 +8,7 @@ weight: 1
 
 Rust define os contratos e a implementação canônica. Os pacotes Python e TypeScript/Node são
 bindings que chamam o mesmo núcleo Rust; não são motores agênticos separados. Entre os consumidores
-previstos estão o backend Python do Vectora e o GH Bot TypeScript, que pode ser implantado de forma
+previstos estão o backend Python da Vectora e o GH Bot TypeScript, que pode ser implantado de forma
 independente, além de produtos futuros.
 
 ```text

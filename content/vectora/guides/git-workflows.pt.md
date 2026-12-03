@@ -41,5 +41,5 @@ rodam em workspace não confiável.
 ## `gh` CLI
 
 Operações de GitHub (criar PR, comentar issue, revisar) usam o `gh` CLI instalado no seu sistema,
-reaproveitando a autenticação que você já tem (`gh auth login`) — o Vectora não pede token do GitHub
+reaproveitando a autenticação que você já tem (`gh auth login`) — a Vectora não pede token do GitHub
 separado.

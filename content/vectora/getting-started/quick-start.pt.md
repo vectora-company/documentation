@@ -6,7 +6,7 @@ weight: 3
 Este guia cobre o primeiro uso depois da instalação. Para compilar o projeto, use o
 [guia de instalação](../installation).
 
-## 1. Inicie o Vectora e configure um modelo
+## 1. Inicie a Vectora e configure um modelo
 
 Abra o aplicativo. Em uma instalação local nova, crie a conta inicial e siga o fluxo de
 configuração. Em seguida, abra **Configurações → Modelos de IA** para escolher os modelos padrão e

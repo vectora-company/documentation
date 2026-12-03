@@ -3,7 +3,7 @@ title: Docker (Infraestrutura Opcional)
 weight: 2
 ---
 
-O Vectora **não roda como container** — o backend roda no host (binário nativo ou
+A Vectora **não roda como container** — o backend roda no host (binário nativo ou
 `uv run vectora start`). O Docker Compose do projeto sobe só a infraestrutura opcional do modo
 **complete**: PostgreSQL, Redis e Qdrant.
 
@@ -44,7 +44,7 @@ serviços.
 ## Por que Redis Stack, não Redis puro
 
 A imagem `redis-stack-server` inclui os módulos RediSearch e RedisJSON, usados pelo cache
-distribuído de LLM. Sem esses módulos, o Vectora cai automaticamente pra um cache em memória local
+distribuído de LLM. Sem esses módulos, a Vectora cai automaticamente pra um cache em memória local
 (sem quebrar, só sem o benefício de compartilhar cache entre instâncias).
 
 ## Veja também

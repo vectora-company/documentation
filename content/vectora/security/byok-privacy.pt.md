@@ -5,12 +5,12 @@ weight: 4
 
 ## O que significa self-hosted
 
-O backend e os dados locais do Vectora ficam na máquina ou infraestrutura que você opera. Isso não
+O backend e os dados locais da Vectora ficam na máquina ou infraestrutura que você opera. Isso não
 significa que todo processamento ocorre offline ou que nenhum dado sai dessa infraestrutura. Quando
-você usa um modelo ou integração externa, o Vectora envia a esse serviço os dados necessários à
+você usa um modelo ou integração externa, a Vectora envia a esse serviço os dados necessários à
 operação solicitada — por exemplo, a mensagem e o contexto selecionado para uma chamada de LLM.
 
-O Vectora também pode se comunicar com serviços auxiliares para funções como autenticação,
+A Vectora também pode se comunicar com serviços auxiliares para funções como autenticação,
 licenciamento, atualizações e integrações que você habilitar. Consulte as configurações da
 instância, os endpoints ativos e as políticas dos serviços que escolher. Não inclua dados
 confidenciais em um provider externo sem autorização para fazê-lo.
@@ -25,7 +25,7 @@ como busca web ou integrações MCP remotas — continuam transmitindo os dados 
 
 ## Proteção dos dados armazenados
 
-O Vectora mantém sessões, configurações e índices na infraestrutura que você administra. O operador
+A Vectora mantém sessões, configurações e índices na infraestrutura que você administra. O operador
 dessa máquina pode acessar os dados locais. Proteja o sistema operacional, backups, volumes e
 credenciais; self-hosting não é criptografia ponta a ponta e não protege contra o administrador do
 próprio servidor.
@@ -33,7 +33,7 @@ próprio servidor.
 ## LGPD e GDPR
 
 Quem opera a instância deve avaliar a base legal e as políticas de cada provider ou integração antes
-de enviar dados pessoais. O Vectora não substitui essa avaliação nem as obrigações do operador.
+de enviar dados pessoais. A Vectora não substitui essa avaliação nem as obrigações do operador.
 
 ## Relatar uma vulnerabilidade
 

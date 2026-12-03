@@ -3,14 +3,14 @@ title: Instalação
 weight: 2
 ---
 
-Há duas formas de usar o Vectora: instalar um pacote desktop publicado ou executar o projeto a
+Há duas formas de usar a Vectora: instalar um pacote desktop publicado ou executar o projeto a
 partir do código-fonte. Os pacotes incluem o backend e o frontend; não é necessário instalar Python
 ou Node para usar o aplicativo desktop.
 
 ## Instalar a versão publicada
 
 Abra a página de
-[releases do Vectora no GitHub](https://github.com/vectora-company/vectora/releases) e escolha um
+[releases da Vectora no GitHub](https://github.com/vectora-company/vectora/releases) e escolha um
 artefato compatível com o seu sistema e arquitetura. A matriz publicada atualmente cobre:
 
 | Sistema | Arquitetura publicada | Formatos disponíveis        |
@@ -77,7 +77,7 @@ publique a porta diretamente na internet sem TLS e controles de acesso.
 
 É necessário configurar ao menos um provider de chat compatível. Embeddings, reranking, busca web,
 transcrição e modelos de decisão são capacidades separadas: configure somente o provider necessário
-para o recurso que deseja usar. O Vectora não exige uma chave Cohere para iniciar o chat nem uma
+para o recurso que deseja usar. A Vectora não exige uma chave Cohere para iniciar o chat nem uma
 chave de busca para usar o workspace.
 
 As chaves podem ser configuradas pela interface em **Configurações → Modelos de IA** ou **Provider

@@ -5,10 +5,10 @@ weight: 5
 
 ## Desktop app
 
-Vectora Desktop checks for updates using the channel configured for the installation. When a version
-is available, the app shows its status and release notes, creates a rotating backup of local data,
-and downloads the package without installing it immediately. Installation is applied when the app
-exits. Users can control automatic checks in preferences and start a manual check.
+Vectora checks for updates using the channel configured for the installation. When a version is
+available, the app shows its status and release notes, creates a rotating backup of local data, and
+downloads the package without installing it immediately. Installation is applied when the app exits.
+Users can control automatic checks in preferences and start a manual check.
 
 Behavior can depend on operating system, installed package format, and published channel. See
 [GitHub releases](https://github.com/vectora-company/vectora/releases) for available versions and
