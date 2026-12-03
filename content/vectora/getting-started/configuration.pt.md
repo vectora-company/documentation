@@ -5,7 +5,7 @@ weight: 4
 
 ## Onde os dados ficam
 
-Tudo que o Vectora precisa pra funcionar mora em `~/.vectora/`:
+Tudo que a Vectora precisa pra funcionar mora em `~/.vectora/`:
 
 ```text
 ~/.vectora/

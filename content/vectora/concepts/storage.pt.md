@@ -30,7 +30,7 @@ Não existe um limite técnico documentado que force a migração pra complete. 
 (memory-mapped, sem servidor) e SQLite roda em modo WAL (leitores concorrentes não bloqueiam o
 escritor). Use lite quando:
 
-- Você usa o Vectora localmente como usuário individual.
+- Você usa a Vectora localmente como usuário individual.
 - Você quer **zero infraestrutura** — sem Docker, sem serviços externos, sem outra coisa pra manter
   no ar além do próprio Vectora.
 - Você não precisa de replicação/backup gerenciado por um serviço de banco de dados terceirizado.
@@ -42,7 +42,7 @@ Não é sobre "aguentar mais usuários" — é sobre **durabilidade e infraestru
 - Você já opera Postgres/Redis/Qdrant na sua empresa e quer consolidar backup, monitoramento e alta
   disponibilidade num único lugar.
 - Você quer busca vetorial híbrida (denso + esparso) nativa do Qdrant, em vez do LanceDB local.
-- Você quer cache distribuído (Redis) compartilhado entre múltiplas instâncias do Vectora atrás de
+- Você quer cache distribuído (Redis) compartilhado entre múltiplas instâncias da Vectora atrás de
   um load balancer.
 - Você tem uma assinatura Pro ativa e precisa dessa topologia por exigência de infraestrutura ou de
   uma política de compliance interna. Hospedar os bancos por conta própria não substitui a

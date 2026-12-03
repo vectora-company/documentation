@@ -37,7 +37,7 @@ workspace precisa ser explicitamente confiado antes do agente poder tocá-lo.
 - Qualquer outra pasta adicionada depois (via o seletor de workspace) exige um diálogo explícito de
   confirmação de confiança antes do agente ganhar acesso de escrita.
 
-Quando você inicia uma sessão em modo Dev sem escolher uma pasta existente, o Vectora cria um
+Quando você inicia uma sessão em modo Dev sem escolher uma pasta existente, a Vectora cria um
 workspace dedicado e já confiado pra essa thread, dentro da sua pasta de Documentos — materializado
 em disco só quando o agente realmente precisa escrever algo, não de forma antecipada no início da
 sessão.

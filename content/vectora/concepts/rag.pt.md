@@ -25,7 +25,7 @@ arquivos e documentos selecionados
  contexto enviado ao modelo escolhido
 ```
 
-O Vectora combina recuperação lexical e vetorial quando esses recursos estão disponíveis na
+A Vectora combina recuperação lexical e vetorial quando esses recursos estão disponíveis na
 configuração. O reranking é configurável e pode usar um provider compatível. A busca web é uma
 ferramenta separada e não deve ser confundida com recuperação local. Provider remoto pode receber a
 consulta e os trechos necessários; confira a política de dados antes de usá-lo com conteúdo
@@ -35,7 +35,7 @@ confidencial.
 
 Os providers e modelos são escolhidos em **Configurações → Ambiente → Modelos de IA**; endpoints e
 credenciais ficam em **Provider Routing**. As opções incluem providers remotos e configurações
-locais compatíveis. O Vectora não exige uma chave Cohere para iniciar o chat. A indexação precisa de
+locais compatíveis. A Vectora não exige uma chave Cohere para iniciar o chat. A indexação precisa de
 um provider de embedding funcional, e o reranking pode ser desligado ou configurado separadamente.
 
 ## Consultar a base

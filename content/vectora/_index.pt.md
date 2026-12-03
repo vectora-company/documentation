@@ -34,7 +34,7 @@ pelo próprio uso. A assinatura não altera a licença do código.
 
 ## Como os dados e modelos funcionam
 
-O Vectora pode ser executado localmente ou em uma máquina que você administra. Modelos locais podem
+A Vectora pode ser executada localmente ou em uma máquina que você administra. Modelos locais podem
 manter as inferências no seu ambiente; ao configurar um provider remoto, as solicitações necessárias
 são enviadas a esse provider. Antes de conectar serviços, leia
 [BYOK e privacidade](./security/byok-privacy) e confira quais dados cada integração recebe.

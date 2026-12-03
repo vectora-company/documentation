@@ -3,7 +3,7 @@ title: Abrir com Vectora
 weight: 3
 ---
 
-No app desktop, o Vectora aparece como opção em **Abrir com** para os arquivos que ele sabe usar
+No app desktop, a Vectora aparece como opção em **Abrir com** para os arquivos que ela sabe usar
 como anexo. Ele nunca se torna o aplicativo padrão de nenhum tipo: é só mais uma opção na lista.
 
 ## Quais arquivos
@@ -15,7 +15,7 @@ como anexo. Ele nunca se torna o aplicativo padrão de nenhum tipo: é só mais 
 - **Texto e código:** texto simples, Markdown, CSV, JSON, XML, HTML, CSS, YAML, Python, JavaScript,
   TypeScript, SQL, shell e as demais linguagens listadas no seletor de anexos.
 - **Pastas:** no Linux, no macOS e no Windows, o menu de contexto de uma pasta (e, no Windows,
-  também o do fundo de uma pasta aberta) oferece o Vectora.
+  também o do fundo de uma pasta aberta) oferece a Vectora.
 
 ## O que acontece ao abrir
 
@@ -23,9 +23,9 @@ como anexo. Ele nunca se torna o aplicativo padrão de nenhum tipo: é só mais 
   arrastasse para o campo de mensagem: cada arquivo respeita o limite de tamanho do seu tipo, e os
   que passam do limite avisam sem impedir os outros. Se você já tinha um rascunho na conversa nova,
   os arquivos se somam a ele.
-- **Pastas** viram um workspace. O Vectora não confia na pasta sozinho: liberar escrita, terminal e
+- **Pastas** viram um workspace. A Vectora não confia na pasta sozinho: liberar escrita, terminal e
   git continua sendo uma ação sua, no diálogo de confiança do workspace.
-- Se o Vectora já está aberto, o arquivo vai para a janela que existe, sem abrir um segundo app.
+- Se a Vectora já está aberto, o arquivo vai para a janela que existe, sem abrir um segundo app.
 
 Também funciona arrastando o arquivo sobre o ícone do app.
 
@@ -33,7 +33,7 @@ Também funciona arrastando o arquivo sobre o ícone do app.
 
 - No Windows, o menu de pastas é instalado pelo instalador padrão (NSIS), por usuário, e removido ao
   desinstalar. O pacote MSI não o registra.
-- O Vectora lê no máximo 50 MB por arquivo ao abri-lo desta forma, e cada tipo tem ainda o seu
+- A Vectora lê no máximo 50 MB por arquivo ao abri-lo desta forma, e cada tipo tem ainda o seu
   próprio limite de anexo.
 
 ## Links do tipo `vectora://`

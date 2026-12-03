@@ -3,9 +3,9 @@ title: MCP Client
 weight: 5
 ---
 
-O Vectora se conecta a servidores MCP de terceiros como cliente — não expõe a si mesmo como servidor
-MCP para outros harnesses. Configure conectores em **Configurações → Ambiente → Plugins**, com
-suporte a transporte `stdio`, `sse` e `http`.
+A Vectora se conecta a servidores MCP de terceiros como cliente — não se expõe como servidor MCP
+para outros harnesses. Configure conectores em **Configurações → Ambiente → Plugins**, com suporte a
+transporte `stdio`, `sse` e `http`.
 
 ## Instalando um conector
 

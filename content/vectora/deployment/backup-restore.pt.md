@@ -26,13 +26,13 @@ diretório de cache temporário).
 
 Se você estiver no modo complete, o backup de dados de RAG/checkpoint/cache fica sob
 responsabilidade do seu provedor gerenciado (Supabase, Neon, Qdrant Cloud) ou da sua própria rotina
-de backup de Postgres/Qdrant/Redis — o Vectora não faz backup automático desses serviços externos
+de backup de Postgres/Qdrant/Redis — a Vectora não faz backup automático desses serviços externos
 por você.
 
 ## Restaurar
 
-Pare o Vectora, restaure o conteúdo de `~/.vectora/` (ou o backup do banco gerenciado, se
-aplicável), suba o Vectora de novo. Não há um comando dedicado de "restore" na CLI hoje — é uma
+Pare a Vectora, restaure o conteúdo de `~/.vectora/` (ou o backup do banco gerenciado, se
+aplicável), suba a Vectora de novo. Não há um comando dedicado de "restore" na CLI hoje — é uma
 operação de arquivo/infra, não uma feature de produto.
 
 ## Migração entre modos de storage

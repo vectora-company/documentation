@@ -3,7 +3,7 @@ title: Changelog
 weight: 9
 ---
 
-Este changelog resume as mudanças disponíveis no Vectora. A versão publicada mais recente é a
+Este changelog resume as mudanças disponíveis na Vectora. A versão publicada mais recente é a
 **0.1.24**, lançada em 4 de novembro de 2026. Consulte o
 [changelog completo](https://github.com/vectora-company/vectora/blob/master/CHANGELOG.md) e as
 [releases](https://github.com/vectora-company/vectora/releases) para ver o histórico e baixar os

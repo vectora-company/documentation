@@ -3,10 +3,10 @@ title: Sandbox
 weight: 5
 ---
 
-Sandbox é a camada de isolamento do Vectora para o acesso do agente a terminal e filesystem. Segue o
+Sandbox é a camada de isolamento da Vectora para o acesso do agente a terminal e filesystem. Segue o
 design do [ai-jail](https://github.com/akitaonrails/ai-jail), do Fabio Akita — as ações do agente
 rodam _dentro_ da jaula, não atrás de uma única chamada de função sandboxed — adaptado à arquitetura
-do Vectora: um único processo de backend de longa duração servindo vários workspaces simultâneos, em
+da Vectora: um único processo de backend de longa duração servindo vários workspaces simultâneos, em
 vez de um processo por invocação.
 
 ## Modelo de ameaça
@@ -36,7 +36,7 @@ jail Linux completo.
 | macOS (`sandbox-exec`, execução pontual) | Perfil Seatbelt limita filesystem e processo. Não há seccomp nem Landlock; a rede fica aberta ou é bloqueada, sem allowlist de destinos. `sandbox-exec` é uma interface legada da Apple; o worker persistente do workspace ainda depende de `bwrap` e não tem suporte nativo no macOS. |
 | Docker                                   | Container com capabilities removidas, `no-new-privileges` e `/tmp` limitado; fora de `lockdown`, a rede não passa pelo filtro de destinos. `lockdown` usa raiz somente leitura e rede desligada. Limites de CPU, memória e processos dependem de cgroups.                              |
 | Singularity/Apptainer                    | Container contido sem herdar o home do host; fora de `lockdown`, a rede não passa pelo filtro de destinos. `lockdown` solicita rede isolada. Não fornece o proxy CONNECT com allowlist do backend Linux local.                                                                         |
-| SSH                                      | Executa no host remoto configurado. O Vectora não aplica nesse host os namespaces, a política de filesystem ou o filtro de egress do backend local.                                                                                                                                    |
+| SSH                                      | Executa no host remoto configurado. A Vectora não aplica nesse host os namespaces, a política de filesystem ou o filtro de egress do backend local.                                                                                                                                    |
 | Modal                                    | Execução cloud isolada e com limites de CPU e memória, mas o diretório do workspace local ainda não é enviado ao sandbox. Não espere que comandos acessem os arquivos locais do projeto nesse backend.                                                                                 |
 
 Use **Configurações → Sandbox** para conferir o estado efetivo do workspace e as dimensões
@@ -45,7 +45,7 @@ indisponível para decisões de segurança.
 
 ## Ativação por workspace
 
-Se o workspace **não tem** `vectora.toml` e você não definiu uma política, o Vectora liga o sandbox
+Se o workspace **não tem** `vectora.toml` e você não definiu uma política, a Vectora liga o sandbox
 sozinho quando o ambiente suporta isolamento nativo (`bwrap` no Linux, WSL2 no Windows); sem esse
 suporte, e sempre no macOS, ele fica desligado. Se o workspace tem `vectora.toml` sem a seção
 `[sandbox]`, o sandbox fica desligado e o workspace se comporta como antes dessa feature existir.
@@ -53,7 +53,7 @@ suporte, e sempre no macOS, ele fica desligado. Se o workspace tem `vectora.toml
 ### Quem define a política
 
 A política que **amplia** o acesso do jail é sua, não do repositório. Um repositório clonado pode
-trazer qualquer `vectora.toml`, então o Vectora guarda a sua política **fora do workspace**, em
+trazer qualquer `vectora.toml`, então a Vectora guarda a sua política **fora do workspace**, em
 `~/.vectora/sandbox-policies/` (um arquivo por workspace), e a edita pela API
 `GET`/`PUT /workspaces/{id}/sandbox/policy` (a gravação exige workspace confiado).
 
@@ -128,14 +128,14 @@ resolver o nome de novo, contra DNS rebinding) e registra cada decisão. HTTP se
 | `open`     | Rede do host, sem filtro. Use só quando precisar; qualquer coisa sai por ela |
 
 `lockdown = true` sempre corta a rede. No WSL2 o proxy não é alcançável pela distro, então a rede
-fica aberta e o Vectora registra o aviso. Detalhes da política de egress das ferramentas em
+fica aberta e a Vectora registra o aviso. Detalhes da política de egress das ferramentas em
 [Políticas de egress](../../guides/egress-policies).
 
 ### Credenciais vinculadas ao destino
 
 No Linux, com backend local `bwrap` e `network = "filtered"`, **Configurações → Sandbox** permite
 vincular uma credencial a um host HTTPS exato que já esteja em `allow_hosts`. O valor fica no cofre
-do Vectora; a política confiável do workspace guarda apenas nome, host, cabeçalho e prefixo. O jail
+da Vectora; a política confiável do workspace guarda apenas nome, host, cabeçalho e prefixo. O jail
 recebe um placeholder na variável de ambiente escolhida, nunca o valor real. Só para esse host, o
 proxy de saída termina o TLS, remove qualquer cópia do cabeçalho enviada pelo processo e injeta o
 valor do cofre antes de abrir outra conexão TLS verificada para o IP de destino já fixado. Os demais
@@ -152,7 +152,7 @@ host específico e conceda somente o cabeçalho necessário ao destino.
 
 ## Como funciona: um worker por workspace
 
-Em vez de criar um processo sandboxed novo a cada chamada de tool, o Vectora mantém um único worker
+Em vez de criar um processo sandboxed novo a cada chamada de tool, a Vectora mantém um único worker
 jailado persistente vivo por workspace com `[sandbox]` habilitado — nasce na primeira ação
 sandboxável, é encerrado quando o workspace fica ocioso. `file_write`, `file_edit` e comandos
 `terminal` pontuais roteiam por esse worker via um protocolo JSON-lines pequeno
@@ -185,7 +185,7 @@ primitivo de isolamento; `docker` também nega acesso a rede sob `lockdown`.
 
 ## Servidores MCP
 
-Um servidor MCP `stdio` que o Vectora não verificou (comunitário, sem assinatura ou com verificação
+Um servidor MCP `stdio` que a Vectora não verificou (comunitário, sem assinatura ou com verificação
 indisponível) **só inicia dentro do jail**, sem opção de rodar solto no computador. Como o protocolo
 MCP é bidirecional, o servidor roda como processo filho do cliente, no mesmo jail do workspace:
 sistema somente leitura, `$HOME` vazio, sem as chaves do backend, seccomp, Landlock, `no_new_privs`,

@@ -5,14 +5,14 @@ weight: 3
 
 **Meus dados saem do meu servidor?** Depende dos recursos usados. Providers externos recebem os
 dados necessários às solicitações que você envia; integrações remotas recebem os dados necessários
-às suas operações. O Vectora também pode usar serviços auxiliares para autenticação, licenciamento,
+às suas operações. A Vectora também pode usar serviços auxiliares para autenticação, licenciamento,
 atualizações ou funções habilitadas. Veja [BYOK e privacidade](../../security/byok-privacy).
 
-**O Vectora tem criptografia ponta a ponta?** Não. O backend precisa ler o conteúdo para executar
+**A Vectora tem criptografia ponta a ponta?** Não. O backend precisa ler o conteúdo para executar
 ferramentas, indexar o workspace e enviar contexto ao modelo escolhido. Proteja a máquina e os
 backups que armazenam os dados.
 
-**Como o Vectora lida com prompt injection?** O conteúdo de arquivos, páginas e resultados de
+**Como a Vectora lida com prompt injection?** O conteúdo de arquivos, páginas e resultados de
 ferramentas é tratado como entrada não confiável. O agente também aplica políticas e aprovações HITL
 às operações conforme o modo de permissão e a configuração do workspace. Esses controles reduzem
 riscos, mas não tornam seguro executar instruções externas sem revisão.

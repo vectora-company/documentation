@@ -3,7 +3,7 @@ title: Reverse Proxy (HTTPS)
 weight: 6
 ---
 
-O Vectora não termina TLS sozinho — em produção, coloque um reverse proxy na frente.
+A Vectora não termina TLS sozinho — em produção, coloque um reverse proxy na frente.
 
 ## Nginx (exemplo mínimo)
 

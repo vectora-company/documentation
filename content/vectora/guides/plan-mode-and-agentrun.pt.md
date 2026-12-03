@@ -11,7 +11,7 @@ agente pelo AgentRun e como as decisões de aprovação ficam registradas.
 
 ## Pré-requisitos
 
-- Um workspace aberto no Vectora.
+- Um workspace aberto na Vectora.
 - Um provider de modelo configurado para o chat.
 - Para Decision Models: um provider de decisão configurado (veja
   [Modelos de decisão](../decision-models)).
@@ -92,7 +92,7 @@ A decisão fica associada ao `run_id` da execução.
 
 #### Acesso a servidores MCP
 
-Antes de usar um servidor MCP, o Vectora avalia a política de MCP e registra o resultado:
+Antes de usar um servidor MCP, a Vectora avalia a política de MCP e registra o resultado:
 
 | Código               | Significado                                          |
 | -------------------- | ---------------------------------------------------- |

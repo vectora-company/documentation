@@ -36,7 +36,7 @@ não recomeça do zero.
 ## Onde os artefatos ficam
 
 `.vectora/context-graph/` dentro do próprio workspace — os mesmos arquivos que `.vectoraignore`
-esconde do resto do Vectora também ficam fora do grafo.
+esconde do resto da Vectora também ficam fora do grafo.
 
 ## Estágios visuais (workbench)
 
@@ -54,7 +54,7 @@ Depois do build, digite o nome exato de uma função ou classe na busca do viewe
 selecione **Resolver símbolo**. A busca de texto continua destacando correspondências no canvas; a
 resolução consulta o grafo e mostra definições de código exatas. Se o mesmo nome existir em mais de
 um arquivo, escolha o candidato pelo caminho e pela localização. A seleção abre o nó no canvas e
-revela sua comunidade, se houver. O Vectora não escolhe por você quando há ambiguidade.
+revela sua comunidade, se houver. A Vectora não escolhe por você quando há ambiguidade.
 
 O agente também pode usar `graph_resolve_symbol` para consultar o grafo do workspace. A ferramenta
 retorna candidatos limitados e não altera os arquivos salvos do grafo.

@@ -7,7 +7,7 @@ Uma tarefa em segundo plano com gatilho `webhook` transforma um evento externo n
 agente: um provider (GitHub, GitLab, Slack, Linear, email, ou sua própria ferramenta de alerta via o
 [endpoint de observabilidade](../observability-webhooks)) posta pra Vectora e, se existir uma tarefa
 casando com o evento, o agente acorda com o payload desse evento embutido na instrução. Esta página
-é a referência dos três modelos concretos que o Vectora já entrega hoje, em ordem crescente do que o
+é a referência dos três modelos concretos que a Vectora já entrega hoje, em ordem crescente do que o
 agente de fato faz com o evento.
 
 Essa capacidade exige uma assinatura **Pro** (automação de chat disparada de fora do produto) — veja
@@ -18,7 +18,7 @@ as [assinaturas e os preços](https://vectora.company/#pricing).
 1. O provider posta em `POST /webhook/{provider}` (ou `POST /webhook/observability` para o contrato
    genérico de alerta). A assinatura é verificada contra uma env var secreta
    (`GITHUB_WEBHOOK_SECRET`, `GITLAB_WEBHOOK_TOKEN`, etc.) antes de qualquer outra coisa acontecer.
-2. O Vectora procura tarefas em segundo plano **habilitadas** com `trigger_type: "webhook"` cujo
+2. A Vectora procura tarefas em segundo plano **habilitadas** com `trigger_type: "webhook"` cujo
    `trigger_config` case com o evento — por exemplo
    `{"provider": "github", "events": ["pull_request"]}`. Várias tarefas casando disparam todas;
    nenhuma casando significa que o evento é persistido (visível no stream de eventos do workbench)
@@ -85,5 +85,5 @@ resto em todo. Referência completa de campos, detalhes de autenticação e conf
 
 - [Webhooks de Observabilidade](../observability-webhooks) — contrato completo de payload e
   configuração de providers pro Modelo 3
-- [Automação do Agente](../agent-automation) — agendamento, delegação e o Vectora Connect
+- [Automação do Agente](../agent-automation) — agendamento, delegação e a Vectora Connect
 - [Usando o Workbench](../using-the-workbench) — a aba Tasks onde essas execuções aparecem

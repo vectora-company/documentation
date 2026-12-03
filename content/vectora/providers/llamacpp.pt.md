@@ -3,7 +3,7 @@ title: llama.cpp e modelos locais
 weight: 20
 ---
 
-O Vectora pode usar um servidor llama.cpp externo ou um runtime gerenciado no dispositivo local.
+A Vectora pode usar um servidor llama.cpp externo ou um runtime gerenciado no dispositivo local.
 
 ## Endpoint externo
 
@@ -13,7 +13,7 @@ resposta incompatível e catálogo vazio.
 
 ## Docker Model Runner
 
-Quando o Docker Model Runner está habilitado, o Vectora usa o endpoint local
+Quando o Docker Model Runner está habilitado, a Vectora usa o endpoint local
 `http://127.0.0.1:12434` e o contrato OpenAI em `/engines/v1`. A tela de Provider Routing verifica o
 Docker CLI, testa a conexão e prepara o modelo escolhido; o modelo pode ser informado como
 `hf.co/Qwen/Qwen3-0.6B`. Essas operações rodam no dispositivo local, com argumentos estruturados e
@@ -24,7 +24,7 @@ habilitado é necessário para esse provider; sem o DMR, ele aparece como indisp
 ## Runtime gerenciado
 
 O instalador consulta releases oficiais do projeto llama.cpp e grava o runtime no diretório de dados
-do usuário. Os arquivos são validados quando há checksum disponível; o Vectora não hospeda nem
+do usuário. Os arquivos são validados quando há checksum disponível; a Vectora não hospeda nem
 reempacota binários.
 
 ## Modelos Hugging Face

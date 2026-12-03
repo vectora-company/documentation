@@ -27,7 +27,7 @@ timeout_s = 10                           # de 0,5 a 60 segundos
 | `id`        | Letras minúsculas, dígitos, `-` e `_`, até 64 caracteres.                                                      |
 | `event`     | `pre_tool` roda antes de uma ferramenta, `post_tool` depois, `pre_response` antes de aceitar a resposta final. |
 | `tools`     | Padrões de nome de ferramenta. Ignorado em `pre_response`, que não tem ferramenta.                             |
-| `command`   | O programa e seus argumentos, em lista. O Vectora nunca passa isso por um shell.                               |
+| `command`   | O programa e seus argumentos, em lista. A Vectora nunca passa isso por um shell.                               |
 | `mode`      | `blocking` pode impedir a ação; `informative` só registra o resultado.                                         |
 | `timeout_s` | Limite de tempo do script.                                                                                     |
 

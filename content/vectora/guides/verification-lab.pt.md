@@ -11,7 +11,7 @@ usar o Evaluation Lab para gravar, reproduzir e comparar execuções.
 
 ## Pré-requisitos
 
-- Um workspace aberto no Vectora.
+- Um workspace aberto na Vectora.
 - Os comandos usados pelos gates (por exemplo `pytest`, `npm test` ou um linter) instalados no
   ambiente do workspace.
 - Para o Evaluation Lab: a CLI `vectora` disponível no terminal.
@@ -24,8 +24,8 @@ A verificação é configurada por workspace num arquivo de perfil; o Evaluation
 
 ### Quality gates
 
-Depois de uma execução, o Vectora roda os gates do perfil de verificação do workspace. O perfil fica
-em `verification/<workspace_id>.json`, dentro da home do Vectora (`~/.vectora` por padrão, ou o
+Depois de uma execução, a Vectora roda os gates do perfil de verificação do workspace. O perfil fica
+em `verification/<workspace_id>.json`, dentro da home da Vectora (`~/.vectora` por padrão, ou o
 diretório definido em `VECTORA_HOME`).
 
 Sem perfil salvo, o workspace usa um perfil padrão ativo e sem gates: nenhuma verificação bloqueia a
@@ -78,7 +78,7 @@ Cada verificação termina em um destes resultados: `passed`, `failed`, `infra_e
 aprovado. Cada gate também informa o motivo: `passed`, `assertion_failed`, `timeout` ou
 `dispatch_error`.
 
-Se o arquivo do perfil estiver corrompido, o Vectora aplica um gate de proteção que falha com
+Se o arquivo do perfil estiver corrompido, a Vectora aplica um gate de proteção que falha com
 política `block`, em vez de ignorar a verificação.
 
 ### Evaluation Lab
