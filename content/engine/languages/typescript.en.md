@@ -5,7 +5,7 @@ weight: 3
 ---
 
 The `@vectora/engine` package uses napi-rs to expose the Rust core to Node.js. It is intended for
-TypeScript hosts such as GH Bot. The npm package is not published yet; build it from this checkout.
+TypeScript hosts such as Vectora Bot. The npm package is not published yet; build it from this checkout.
 
 ```bash
 scons install

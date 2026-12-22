@@ -8,7 +8,7 @@ weight: 1
 
 Rust defines the canonical contracts and implementation. The Python and TypeScript/Node packages are
 bindings that cross into the same Rust core; they are not separate agent runtimes. The intended
-consumers include the Python Vectora backend and the independently deployable TypeScript GH Bot, as
+consumers include the Python Vectora backend and the independently deployable TypeScript Vectora Bot, as
 well as future products.
 
 ```text

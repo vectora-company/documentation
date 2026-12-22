@@ -20,16 +20,15 @@ tools, workbenches, and workspace knowledge.
 
 [GitHub repository](https://github.com/vectora-company/vectora) · [Read the documentation](vectora/)
 
-## GH Bot
+## Vectora Bot
 
-[![GH Bot — GitHub automation](/gh-bot/gh-bot-banner.svg)](gh-bot/)
+[![Vectora Bot — self-hosted agent in your channels](/vectora-bot/banner.svg)](vectora-bot/)
 
-A self-hosted GitHub bot for pull request review and repository automation, with a dashboard and CLI
-for configuring its behavior.
+A self-hosted AI agent for GitHub, WhatsApp, Slack, Discord and Telegram, running the operator's model with in-channel approvals and a control panel without chat.
 
-**Tags:** `GitHub bot` · `code review` · `automation` · `self-hosted` · `TypeScript`
+**Tags:** `AI agent` · `GitHub` · `WhatsApp` · `Slack` · `Discord` · `Telegram` · `self-hosted` · `TypeScript`
 
-[GitHub repository](https://github.com/vectora-company/gh-bot) · [Read the documentation](gh-bot/)
+[GitHub repository](https://github.com/vectora-company/vectora-bot) · [Read the documentation](vectora-bot/)
 
 ## Engine
 
