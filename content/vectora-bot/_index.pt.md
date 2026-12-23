@@ -32,6 +32,13 @@ Código-fonte e contribuições:
 
 > A logo e o banner desta página são a identidade visual provisória do Vectora Bot.
 
+> **Estado atual:** canais, reviews, aprovações e o painel de controle básico estão na `main`.
+> Configuração por repositório, login e integrações OAuth, settings em página, regras de negócio e o
+> painel mobile com salvamento concorrente seguro estão implementados numa stack de pull requests
+> ainda aberta (Bot #40–#52), aguardando merge e validação manual em aparelho real. As páginas desta
+> seção descrevem esse conjunto e marcam o que ainda não está na `main`; veja o
+> [Roadmap](./roadmap/).
+
 ## Comece aqui
 
 - [Primeiros Passos](./getting-started/)

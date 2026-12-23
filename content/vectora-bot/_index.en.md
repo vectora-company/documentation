@@ -33,6 +33,13 @@ Source code and contributions:
 
 > The logo and banner on this page are Vectora Bot's provisional visual identity.
 
+> **Current state:** channels, reviews, approvals and the basic control panel are on `main`.
+> Per-repository configuration, account login and OAuth integrations, the settings page, business
+> rules and the mobile panel with safe concurrent saving are implemented in a still-open
+> pull-request stack (Bot #40–#52), awaiting merge and manual validation on a real device. The pages
+> in this section describe that set and mark what is not on `main` yet; see the
+> [Roadmap](./roadmap/).
+
 ## Start here
 
 - [Getting Started](./getting-started/)
